@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0EV8TPJ615"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0EV8TPJ615');</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Take manual data work off your team | SystemFlow</title>
+<meta name="description" content="I find the cheapest way to take a manual data task off your team: a $49 tool set up for you or a custom pipeline. Fixed price, tested on your data.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://getsystemflow.com/">
+<link rel="alternate" type="application/rss+xml" title="SystemFlow blog" href="https://getsystemflow.com/blog/feed.xml">
+<meta property="og:type" content="website"><meta property="og:url" content="https://getsystemflow.com/">
+<meta property="og:title" content="Take manual data work off your team | SystemFlow"><meta property="og:description" content="I find the cheapest way to take a manual data task off your team: a $49 tool set up for you or a custom pipeline. Fixed price, tested on your data.">
+<meta property="og:image" content="https://getsystemflow.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US"><meta property="og:site_name" content="SystemFlow">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://getsystemflow.com/#website", "url": "https://getsystemflow.com/", "name": "SystemFlow", "publisher": {"@type": "Organization", "@id": "https://getsystemflow.com/#org", "name": "SystemFlow", "url": "https://getsystemflow.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://getsystemflow.com/#org", "name": "SystemFlow", "url": "https://getsystemflow.com/", "founder": {"@type": "Person", "@id": "https://getsystemflow.com/about/#person", "name": "Illia Vasylchenko", "jobTitle": "AI process optimization consultant", "url": "https://getsystemflow.com/about/", "sameAs": ["https://www.linkedin.com/in/elijah-vasylchenko-automation", "https://github.com/elijahvasylchenko"]}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;600;700&family=Sora:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f172a;--text:#334155;--muted:#64748b;--muted-strong:#475569;--line:#e2e8f0;--surface:#f8fafc;--paper:#fff;--action:#2563eb;--action-hover:#1d4ed8;--verified:#047857;--warn:#b45309;--warn-text:#92400e;--warn-bg:#fffbeb;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--text);font:400 18px/1.7 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--action)}a:hover{color:var(--action-hover)}
+h1,h2,h3{font-family:'Sora',sans-serif;color:var(--ink);font-weight:700;line-height:1.25}
+h1{font-size:clamp(30px,4vw,42px);letter-spacing:-.02em;line-height:1.2;margin:6px 0 16px}
+h2{font-size:26px;margin:52px 0 14px;scroll-margin-top:20px}h3{font-size:19px;margin:28px 0 8px}
+p,ul,ol{margin:0 0 16px}ul,ol{padding-left:22px}li{margin-bottom:6px}strong{color:var(--ink)}
+header.site{border-bottom:1px solid var(--line);background:var(--paper)}
+.nav{max-width:1040px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:'Sora',sans-serif;font-weight:700;color:var(--ink);text-decoration:none;font-size:20px}
+.nav-links{display:flex;gap:20px;align-items:center;font-size:15px}.nav-links a{color:var(--text);text-decoration:none}.nav-links a:hover,.nav-links a.on{color:var(--ink)}
+.nav-links .ua{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.btn{display:inline-block;background:var(--action);color:#fff!important;text-decoration:none;border:0;border-radius:8px;padding:12px 20px;font:600 16px/1.2 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.btn:hover{background:var(--action-hover)}.nav .btn{padding:9px 14px;font-size:14px}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.crumbs{font-size:13px;color:var(--muted);margin:22px 0}.crumbs a{color:var(--muted);text-decoration:none}
+.label,.metaline{font-family:var(--mono);font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted-strong)}
+.short{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0}
+.short .label{margin-bottom:6px}.short p{margin:0}
+.byline{display:flex;gap:12px;align-items:center;font-size:15px;color:var(--muted);margin:16px 0}
+.avatar{flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:var(--surface);border:1px solid var(--line);font:700 14px/40px 'Sora',sans-serif;color:var(--ink);text-align:center}
+.byline b{color:var(--ink);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.chip{font-family:var(--mono);font-size:13px;border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--muted-strong);background:var(--paper)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:22px 0}
+.stat{border:1px solid var(--line);border-radius:10px;padding:14px}.stat b{display:block;font-family:var(--mono);font-weight:500;font-size:22px;color:var(--ink);line-height:1.2}
+.stat span{font-size:13px;color:var(--muted);line-height:1.4;display:block;margin-top:4px}
+details.toc{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:0 0 8px;font-size:15px}
+details.toc summary{font-family:var(--mono);font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted-strong);font-weight:500}
+details.toc ol{margin:10px 0 0 18px}details.toc a{color:var(--text);text-decoration:none}
+.tbl{overflow-x:auto;margin:16px 0 6px;-webkit-overflow-scrolling:touch;position:relative}
+.tbl.fit table{min-width:0}
+.tbl.fade{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15.5px;background:var(--paper)}
+th{font-family:'Sora',sans-serif;font-size:14px;color:var(--ink);text-align:left;border-bottom:1px solid var(--ink);padding:10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td:first-child,th:first-child{position:sticky;left:0;background:var(--paper);font-weight:600;color:var(--ink)}
+td[style*="right"],td.mono{font-family:var(--mono);font-size:14.5px}td.me{background:var(--surface)}
+.caption{font-family:var(--mono);font-size:12.5px;color:var(--muted);line-height:1.5;margin:6px 0 18px}
+pre{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;overflow-x:auto;font:13.5px/1.55 var(--mono);color:var(--ink);margin:0 0 18px}
+code{font-family:var(--mono);font-size:.88em}:not(pre)>code{background:var(--surface);border:1px solid var(--line);padding:1px 5px;border-radius:4px}
+figure.proof{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:18px 0 22px}
+figure.proof figcaption{font-family:var(--mono);font-size:12px;color:var(--muted-strong);background:var(--surface);border-bottom:1px solid var(--line);padding:8px 12px}
+figure.proof img,figure.proof video{display:block;width:100%;height:auto}
+.proof-missing{background:var(--warn-bg);color:var(--warn-text);border:1px dashed var(--warn);padding:12px;font:13px/1.5 var(--mono)}
+mark.data{background:var(--warn-bg);color:var(--warn-text);border:1px dashed var(--warn);padding:1px 4px;font:13px/1.5 var(--mono)}
+aside.note-wrong{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:36px 0;color:var(--muted-strong)}
+aside.note-wrong .label{margin-bottom:6px}aside.note-wrong p:last-child{margin:0}
+section.diy{border:1px solid var(--ink);border-radius:10px;padding:18px 18px 4px;margin:40px 0}
+section.diy h2{font-size:20px;margin:6px 0 10px}section.diy pre{background:var(--paper)}
+h2.breaks::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--warn);margin-right:10px;vertical-align:middle}
+.offer-compact{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:6px 0 22px;font-size:15.5px;background:var(--surface)}
+.offer{border:1px solid var(--line);border-radius:12px;padding:24px;margin:44px 0}
+.offer-h{margin:0 0 6px;font-size:23px}
+.countdown{font-family:var(--mono);font-size:13px;color:var(--muted-strong);margin:4px 0 16px}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.tiers.one{grid-template-columns:minmax(0,340px)}
+.tier{border:1px solid var(--line);border-radius:10px;padding:16px}
+.tier.pick{border-color:var(--action);box-shadow:0 0 0 1px var(--action) inset}
+.tier .name{font-family:'Sora',sans-serif;font-weight:700;color:var(--ink);font-size:17px}
+.tier .for{font-size:14px;color:var(--muted);margin:4px 0 10px;line-height:1.5}
+.price{font-family:var(--mono);font-size:22px;color:var(--action);font-weight:500}
+.under .price,.offer-compact .price,p .price,td .price{font-size:inherit}
+.old{font-family:var(--mono);font-size:14px;color:var(--muted);text-decoration:line-through;margin-right:6px}
+.tier .meta{font-family:var(--mono);font-size:12.5px;color:var(--muted-strong);margin:2px 0 10px}
+.tier ul{font-size:14px;line-height:1.5;margin:0 0 0 16px;padding:0}
+.guarantee{margin:18px 0 10px;font-weight:600;color:var(--ink)}
+.note{font-size:15px;color:var(--muted)}.under{font-size:15px;color:var(--muted-strong);margin-top:10px}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600;color:var(--ink)}details p{margin:10px 0 0}
+details.toc{border-bottom:1px solid var(--line)}
+.box{border:1px solid var(--line);border-radius:10px;padding:20px;margin:16px 0}
+.task .row{margin-bottom:14px}.task label{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:6px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:8px;font:400 16px/1.4 'Plus Jakarta Sans',sans-serif;color:var(--ink);background:#fff}
+textarea{min-height:96px;resize:vertical}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.calc label{display:block;font-size:13px;font-weight:600;color:var(--muted-strong);margin-bottom:6px}
+.calc-out{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.calc-out b{display:block;font-family:var(--mono);font-size:24px;font-weight:500;color:var(--ink)}.calc-out span{font-size:14px;color:var(--muted)}
+ol.steps{list-style:none;counter-reset:s;padding:0}ol.steps li{counter-increment:s;position:relative;padding-left:44px;margin:0 0 16px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);font:500 14px/28px var(--mono);text-align:center;color:var(--ink)}
+.author{display:flex;gap:14px;align-items:flex-start;border-top:1px solid var(--line);padding-top:22px;margin-top:40px;font-size:15.5px}
+.related{margin:36px 0 56px}.related h2{font-size:20px;margin:0 0 12px}
+.rows{list-style:none;padding:0;margin:0}.rows li{border-top:1px solid var(--line);padding:18px 0;margin:0}
+.rows a.t{font-family:'Sora',sans-serif;font-weight:700;color:var(--ink);text-decoration:none;font-size:19px;line-height:1.3;display:block;margin:4px 0}
+.rows a.t:hover{color:var(--action)}.rows li.deep a.t{font-size:22px}.rows p{margin:4px 0 0;font-size:16px}
+.rows .when{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin-top:8px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.filters button{font:500 13px var(--mono);border:1px solid var(--line);background:var(--paper);color:var(--muted-strong);border-radius:6px;padding:5px 10px;cursor:pointer}
+.filters button.on{border-color:var(--ink);color:var(--ink)}
+.start{border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0}
+.start a.t{font-family:'Sora',sans-serif;font-weight:700;color:var(--ink);text-decoration:none;font-size:20px;display:block;margin:4px 0}
+.cta-strip{border-top:1px solid var(--line);margin:40px 0 56px;padding-top:24px}.cta-strip h2{margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.card{border:1px solid var(--line);border-radius:10px;padding:16px;text-decoration:none;color:var(--text);display:block}
+.card b{display:block;font-family:'Sora',sans-serif;color:var(--ink);margin-bottom:4px}.card:hover{border-color:var(--action)}
+.hero{padding:36px 0 8px}.hero p.sub{font-size:20px;color:var(--text)}
+.demo{border:1px solid var(--line);border-radius:12px;padding:16px;margin:18px 0 6px}
+.demo-tabs{display:none;flex-wrap:wrap;gap:8px;margin-bottom:16px}.demo.js .demo-tabs{display:flex}
+.demo-tabs button{font:500 13.5px/1.3 var(--mono);border:1px solid var(--line);background:var(--paper);color:var(--muted-strong);border-radius:6px;padding:9px 11px;min-height:40px;cursor:pointer}
+.demo-tabs button[aria-pressed=true]{border-color:var(--ink);color:var(--ink);background:var(--surface)}
+.demo.js .demo-case{display:none}.demo.js .demo-case.on{display:block}.demo-case h3{margin:20px 0 10px}.demo.js .demo-case h3{display:none}
+.demo-mail{background:var(--surface);border-radius:8px;padding:14px 16px}.demo-head{font-size:14px;line-height:1.5;color:var(--muted-strong);margin:6px 0 10px;overflow-wrap:anywhere}
+.demo-body{white-space:pre-line;font-size:15.5px;line-height:1.55;color:var(--ink);overflow-wrap:anywhere}.demo-mail img{display:block;width:100%;height:auto;margin-top:12px;border:1px solid var(--line)}
+.demo-out{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-top:12px;font-size:15.5px;line-height:1.55}.demo-out p{margin:6px 0 8px}.demo-out p:last-child{margin-bottom:0}
+.demo-out.ok .label{color:var(--verified)}.demo-out.hold .label{color:var(--warn-text)}
+.demo-out table{min-width:0;font-size:14.5px;line-height:1.45}.demo-out th,.demo-out td{padding:8px 6px}.demo-out td b{font-family:var(--mono);font-weight:500;font-size:13.5px;color:var(--ink);overflow-wrap:anywhere}
+.demo-out td:first-child{font-family:var(--mono)}.demo-out .num{text-align:right;font-family:var(--mono);font-size:13.5px}
+.draft-banner{background:var(--warn-bg);color:var(--warn-text);font:12px/1.4 var(--mono);text-align:center;padding:6px}
+footer.site{border-top:1px solid var(--line);margin-top:48px;padding:26px 20px;font-size:14px;color:var(--muted);text-align:center}footer.site a{color:var(--muted);margin:0 8px}
+@media(max-width:640px){body{font-size:17px}h2{font-size:22px}.calc-grid,.calc-out{grid-template-columns:1fr}.nav-links a:not(.btn):not(.ua):not(.keep){display:none}.nav-links{gap:14px}.offer{padding:18px}.hero p.sub{font-size:18px}}
+</style>
+</head>
+<body>
+
+<header class="site"><nav class="nav"><a class="logo" href="/">SystemFlow</a>
+<div class="nav-links"><a class="keep" href="/blog/">Blog</a><a href="/offers/">Offers</a><a href="/about/">About</a><a class="ua" href="https://systemflow.com.ua/" hreflang="uk">UA</a><a class="btn" href="#task">Send me your task</a></div></nav></header>
+<main>
+<div class="wrap">
+<section class="hero">
+<div class="metaline">AI process optimization · fixed price</div>
+<h1>I find the cheapest way to take a manual data task off your team.</h1>
+<p class="sub">Sometimes that's a $49 tool I set up for you, sometimes a custom pipeline into a system with no API. Fixed price either way.</p>
+<a class="btn" href="#task">Send me your task</a>
+<p class="under">Free written reply within 1 business day: which path I'd take, including when you don't need me. If it needs a full Process review (<span class="price" data-standard="$250">$200</span>, credited to the build), I'll say so.</p>
+</section>
+
+<h2 id="cost">What does manual data work cost today?</h2>
+<p>Someone copies orders, invoices or leads from emails, PDFs and portals into a sheet, CRM or ERP. Each item takes a few minutes. Added up, it is often a part-time salary.</p>
+<div class="stats">
+<div class="stat"><b>9+ h/week</b><span>spent moving data by hand (Parseur + QuestionPro survey, 2025)</span></div>
+<div class="stat"><b>$46,170</b><span>US median pay for order clerks, per year (BLS, May 2025)</span></div>
+<div class="stat"><b>$13/h</b><span>median rate for a data entry VA on Upwork (Nov 2026)</span></div>
+</div>
+<p>Price your own task in ten seconds:</p>
+<div class="box calc">
+<div class="calc-grid">
+<div><label for="cItems">Items per day</label><input id="cItems" type="number" min="0" value="20" inputmode="decimal"></div>
+<div><label for="cMin">Minutes per item</label><input id="cMin" type="number" min="0" step="0.5" value="4" inputmode="decimal"></div>
+<div><label for="cRate">Cost per hour, $</label><input id="cRate" type="number" min="0" step="0.1" value="22.20" inputmode="decimal"></div>
+</div>
+<div class="calc-out"><div><b id="oHours">0</b><span>hours a month</span></div><div><b id="oMonth">$0</b><span>per month</span></div><div><b id="oYear">$0</b><span>per year</span></div></div>
+<div class="caption">Formula: items/day × minutes ÷ 60 × 21 working days × hourly cost · Example inputs · Default rate: US median for order clerks, $22.20/h, before payroll costs · Source: BLS OEWS, May 2025</div>
+</div>
+
+<h2 id="paths">Which way should you go?</h2>
+<p>Four honest options. Each one is the cheapest for some tasks, and sometimes the cheapest one is not me.</p>
+<div class="tbl"><table>
+<thead><tr><th>Path</th><th>Cost (as of Nov 2026)</th><th>Fits when</th></tr></thead>
+<tbody>
+<tr><td>Data entry VA</td><td>Upwork median $13/h, typical $10-20</td><td>Low volume, each item needs judgment, changes often</td></tr>
+<tr><td>Ready tool</td><td>Parseur $49/mo for 100 pages, $129/mo for 1,000; Browse AI from $19/mo; Power Automate Desktop free for attended use on Windows 11</td><td>Fixed layouts and a native integration to your sheet or CRM</td></tr>
+<tr><td>Build it yourself</td><td>Zapier, Make or n8n plan + your hours</td><td>You like building and have the time</td></tr>
+<tr><td>Done by me</td><td class="me">from <span class="old launch-only">$300</span><span class="price" data-standard="$300">$250</span> (Tool setup) or <span class="old launch-only">$600</span><span class="price" data-standard="$600">$400</span> (Pipeline)</td><td class="me">Messy input, checks before saving, no API, several systems</td></tr>
+</tbody></table></div>
+<p class="caption">Sources: Upwork data entry rates; Parseur pricing page; ColdIQ on Browse AI; Automation Atlas on Power Automate · as of Nov 2026</p>
+
+<h2 id="how">How do I decide?</h2>
+<p>Every recommendation comes from the same five questions.</p>
+<ol class="steps">
+<li><b>Volume.</b> How many emails, documents or records a month, and in the busiest month?</li>
+<li><b>Variety.</b> How many different layouts or senders?</li>
+<li><b>Destination.</b> Does the target system have a native integration, an API, or nothing?</li>
+<li><b>Cost of an error.</b> What happens if a wrong number lands in the system?</li>
+<li><b>Upkeep.</b> Who notices and fixes it when something changes?</li>
+</ol>
+
+<section class="offer" id="offer"><h2 class="offer-h">Fixed-price packages</h2><div class="countdown">Launch prices until 31 Dec 2026, 23:59 UTC · <span class="left">…</span> left</div><div class="tiers"><div class="tier"><div class="name">Process review</div><div class="for">Your task mapped and priced. I tell you which path fits, including when you don&#x27;t need me.</div><div><span class="old launch-only">$250</span><span class="price" data-standard="$250">$200</span></div><div class="meta">2 business days</div><ul><li>Written plan: cost today, cost after, payback</li><li>Which path: VA, ready tool, DIY or custom</li><li>Credited to any setup or build ordered within 30 days</li></ul></div><div class="tier"><div class="name">Tool setup</div><div class="for">A ready tool is enough. I choose it and set it up for your fields.</div><div><span class="old launch-only">$300</span><span class="price" data-standard="$300">$250</span></div><div class="meta">3 business days · support 2 weeks</div><ul><li>Tool configured in your accounts</li><li>Connected to your sheet or CRM</li><li>Tested on your own samples</li><li>Short Loom for your team</li><li>Tool subscription paid by you</li></ul></div><div class="tier pick"><div class="name">Pipeline</div><div class="for">Emails or PDFs vary, one message holds several requests, data needs checks.</div><div><span class="old launch-only">$600</span><span class="price" data-standard="$600">$400</span></div><div class="meta">5 business days · support 2 weeks</div><ul><li>Fields extracted into your columns</li><li>Duplicate and required-field checks</li><li>Review tab for unsure items</li><li>Acceptance test on your own samples</li></ul></div><div class="tier"><div class="name">Pipeline + system</div><div class="for">The target system has no API, or the input needs judgment.</div><div><span class="old launch-only">$900</span><span class="price" data-standard="$900">$600</span></div><div class="meta">7 business days · support 2 weeks</div><ul><li>Writes into a system with no API, or</li><li>AI classification with error checks</li><li>Review queue and alerts</li></ul></div><div class="tier"><div class="name">Several systems</div><div class="for">Several inboxes, sheets or CRMs kept in sync.</div><div><span class="old launch-only">$1,400</span><span class="price" data-standard="$1,400">$950</span></div><div class="meta">10 business days · support 1 month</div><ul><li>Several sources and destinations</li><li>Monitoring and alerts when something stops</li></ul></div></div><p class="guarantee">You pay the second half only if it passes the test we agreed on your own data.</p><p class="note">Payment by Payoneer invoice: 50% upfront, 50% after the demo. After included support: from $50/month for a simple setup, $150–200/month for complex systems.</p><a class="btn" href="#task">Send me your task</a><p class="under">Free written reply within 1 business day: which path I'd take, including when you don't need me. If it needs a full Process review (<span class="price" data-standard="$250">$200</span>, credited to the build), I'll say so.</p></section>
+
+<h2 id="proof">What have I built?</h2>
+<ul>
+<li><b>Order emails and PDFs → checked rows.</b> A working demo on made-up orders. <a href="/offers/order-entry/">See what it does with a messy order</a>. Stack: n8n, Claude, Google Sheets.</li>
+<li><b>Request emails → Google Sheet.</b> Incoming request emails are read by an LLM, checked, and logged as one row per request. Built in my process optimization work at a media marketplace; names and internal numbers stay private. Stack: n8n, an LLM step, Google Sheets.</li>
+<li><b>Partner export → import file.</b> A converter that turns partner exports into a legacy system's import format, so nobody retypes them. Same employer, same rule. Stack: n8n.</li>
+<li><b>Sales call QA pipeline.</b> Call recordings are transcribed and scored automatically; transcription takes 30–120 seconds per call (public README). Stack: Binotel, AssemblyAI, GPT-4o-mini, Airtable.</li>
+</ul>
+
+<h2 id="blog">From the blog</h2>
+<p class="note">First posts are on the way.</p>
+<p><a href="/blog/">All posts</a></p>
+
+<h2 id="about">Who you'll work with</h2>
+<p>I'm Illia Vasylchenko, an AI process optimization consultant who also builds. I work alone, in writing first, at a fixed price agreed before work starts. <a href="/about/">More about me</a>.</p>
+
+<section class="task" id="task"><h2>Send me your task</h2>
+<p>Describe what gets typed by hand. I reply in writing within 1 business day.</p>
+<form class="task-form box" data-page="home">
+<div class="row"><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
+<div class="row"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+<div class="row"><label for="f-company">Company and country</label><input id="f-company" name="company" required placeholder="Northline Supply, UK"></div>
+<div class="row"><label for="f-task">What gets typed by hand, from where to where?</label><textarea id="f-task" name="task" required placeholder="Order emails from 12 customers → our Google Sheet → QuickBooks"></textarea></div>
+<div class="row"><label for="f-volume">How many a month?</label><select id="f-volume" name="volume" required><option value="" disabled selected>Select…</option><option>Under 100</option><option>100–500</option><option>500–2,000</option><option>Over 2,000</option></select></div>
+<div class="row"><label for="f-who">Who does it now, and roughly how many hours a week?</label><input id="f-who" name="who_hours" placeholder="Our office manager, ~6 hours a week"></div>
+<input type="hidden" name="package" value="">
+<div hidden><label for="f-website">Leave this empty</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
+<button class="btn" type="submit">Send me your task</button>
+<p class="under">No call needed. I reply by email.</p>
+</form></section>
+
+</div>
+</main>
+<footer class="site">© 2026 SystemFlow · Illia Vasylchenko · <a href="/blog/">Blog</a><a href="/blog/feed.xml">RSS</a><a href="https://www.linkedin.com/in/elijah-vasylchenko-automation">LinkedIn</a><a href="mailto:illia@systemflow.com.ua">illia@systemflow.com.ua</a></footer>
+<script>
+(function(){
+var END=new Date('2026-12-31T23:59:59Z');
+function tick(){var l=END-new Date();
+ if(l<=0){document.querySelectorAll('.launch-only').forEach(function(x){x.remove()});
+  document.querySelectorAll('.price[data-standard]').forEach(function(x){x.textContent=x.dataset.standard});
+  document.querySelectorAll('.countdown').forEach(function(x){x.remove()});return false}
+ var d=Math.floor(l/864e5),h=Math.floor(l%864e5/36e5),m=Math.floor(l%36e5/6e4);
+ document.querySelectorAll('.countdown .left').forEach(function(x){x.textContent=d+'d '+h+'h '+m+'m'});return true}
+if(tick())setInterval(tick,60000);
+var ci=document.getElementById('cItems');
+if(ci){var f=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+ var calc=function(){var a=+ci.value||0,b=+document.getElementById('cMin').value||0,r=+document.getElementById('cRate').value||0,h=a*b/60*21;
+  document.getElementById('oHours').textContent=Math.round(h);document.getElementById('oMonth').textContent=f(h*r);document.getElementById('oYear').textContent=f(h*r*12)};
+ ['cItems','cMin','cRate'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc()}
+document.querySelectorAll('.tbl').forEach(function(w){var s=function(){w.classList.toggle('fade',w.scrollWidth-w.clientWidth-w.scrollLeft>4)};w.addEventListener('scroll',s);window.addEventListener('resize',s);s()});
+document.querySelectorAll('.demo').forEach(function(d){var bs=d.querySelectorAll('.demo-tabs button'),cs=d.querySelectorAll('.demo-case');d.classList.add('js');
+ var show=function(k){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.case===k?'true':'false')});cs.forEach(function(c){c.classList.toggle('on',c.dataset.case===k)})};
+ bs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.case)})});if(bs.length)show(bs[0].dataset.case)});
+var fb=document.querySelectorAll('.filters button');
+fb.forEach(function(b){b.addEventListener('click',function(){fb.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var k=b.dataset.f;
+ document.querySelectorAll('.rows.filterable li').forEach(function(li){li.style.display=(k==='all'||li.dataset.pillar===k||li.dataset.niche===k)?'':'none'})})});
+document.querySelectorAll('[data-package]').forEach(function(a){a.addEventListener('click',function(){var i=document.querySelector('.task-form input[name=package]');if(i)i.value=a.dataset.package})});
+document.querySelectorAll('.task-form').forEach(function(form){form.addEventListener('submit',function(ev){ev.preventDefault();
+ var btn=form.querySelector('button');btn.disabled=true;btn.textContent='Sending…';var q=new URLSearchParams(location.search);
+ var v=function(n){var el=form.elements[n];return el?el.value:''};
+ var data={name:v('name'),email:v('email'),tg_user_id:v('email'),company:v('company'),task:v('task'),volume:v('volume'),who_hours:v('who_hours'),package:v('package'),website:v('website'),
+  page:form.dataset.page,utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',lang:'en',source:'en-'+form.dataset.page};
+ fetch('https://workflow-control-environment.systemflow.com.ua/webhook/getsystemflow-task',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).then(function(r){if(!r.ok)throw 0;
+  form.innerHTML='<p><b>Got it.</b> I\'ll reply by email within 1 business day.</p>'}).catch(function(){btn.disabled=false;btn.textContent='Send me your task';
+  form.insertAdjacentHTML('beforeend','<p class="note">Something went wrong. Email me at illia@systemflow.com.ua instead.</p>')})})});
+})();
+</script>
+</body></html>
